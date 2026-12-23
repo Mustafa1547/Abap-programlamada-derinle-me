@@ -546,6 +546,7 @@ CLASS lcl_carrier IMPLEMENTATION.
     ENDLOOP.
   ENDMETHOD.
 
+
   METHOD get_average_free_seats.
     r_result = REDUCE #(
                  INIT i = 0
